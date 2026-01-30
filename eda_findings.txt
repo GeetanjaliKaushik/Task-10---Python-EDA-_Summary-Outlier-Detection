@@ -1,0 +1,52 @@
+Key Findings from Exploratory Data Analysis
+
+1️⃣ Dataset Overview
+
+The dataset contains multiple numerical and categorical variables suitable for statistical analysis.
+
+Initial inspection using .info() and .describe() helped understand data types, ranges, and variability.
+
+2️⃣ Missing Values Analysis
+
+Some columns contained missing values, but most features had low missing value percentages.
+
+Missing values were handled carefully to avoid data loss and bias in analysis.
+
+3️⃣ Distribution Analysis
+
+Histogram analysis showed that most numerical variables are right-skewed, indicating higher frequency of lower values.
+
+Boxplots revealed the presence of extreme values (outliers) in key numerical columns.
+
+4️⃣ Outlier Detection (IQR Method)
+
+Outliers were detected using the Interquartile Range (IQR) method, which is robust against skewed data.
+
+A small percentage of records fell outside the acceptable IQR range.
+
+5️⃣ Outlier Handling
+
+Outliers were either removed or capped to reduce their impact on overall analysis.
+
+Capping was preferred to retain data volume while minimizing distortion.
+
+6️⃣ Correlation Analysis
+
+Strong positive correlation was observed between major business variables such as Sales and Profit.
+
+Weak or near-zero correlations indicated independent variables with minimal linear relationship.
+
+7️⃣ Data Quality Improvement
+
+After cleaning, the dataset showed:
+
+Reduced variance caused by extreme values
+
+More stable statistical summaries
+
+Improved readiness for visualization and modeling
+
+8️⃣ Final Output
+
+The cleaned dataset was successfully exported for further analysis, dashboarding, or machine learning tasks.
+
